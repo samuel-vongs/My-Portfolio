@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Timjul Kamven Vongbut</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="mediaqueries.css" />
+    <link rel="shortcut icon" href="./assets/favicon..png" type="image/x-icon">
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body>
+    <nav id="desktop-nav">
+        <div class="logo">Timjul Kamven Vongbut</div>
+        <div>
+            <ul class="nav-links">
+              <li><a href="#about">About</a></li>
+              <li><a href="#experience">Technologies</a></li>
+              <li><a href="#projects">Projects</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+    <nav id="hamburger-nav">
+        <div class="logo">Timjul Kamven Vongbut</div>
+        <div class="hamburger-menu">
+        <div class="hamburger-icon" onclick="toggleMenu()">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        <div class="menu-links">
+          <li><a href="#about" onclick="toggleMenu()">About</a></li>
+          <li><a href="#experience" onclick="toggleMenu()">Technologies</a></li>
+          <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
+          <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
+        </div>
+      </div>
+    </nav>
+    <section id="profile">
+      <!-- <div class="section__pic-container"> -->
+        <img src="./assets/profile.jpg" alt="Timjul Kamven Vongbut's profile picture" class="section__pic-container"/>
+      <!-- </div> -->
+      <div class="section__text">
+        <p class="section__text__p1">Hi there 👋 <br/> I'm</p>
+        <h1 class="title">Timjul Kamven Vongbut</h1>
+        <p class="section__text__p2">A mobile app developer sold out to building scalable mobile applications</p>
+        <div class="btn-container">
+          <button
+            class="btn btn-color-2"
+            onclick="window.open('./assets/timjul_developer_resume.pdf')"
+          >
+            Download my Resume
+          </button>
+          <button class="btn btn-color-1" onclick="location.href='#contact'">
+            Contact Info
+          </button>
+
+        </div>
+        <div id="socials-container">
+          <img
+            src="./assets/linkedin.png"
+            alt="My LinkedIn profile"
+            class="icon"
+            onclick="location.href='https://www.linkedin.com/in/timjul-kamven-vongbut/'"
+          />
+          <img
+            src="./assets/github.png"
+            alt="My Github profile"
+            class="icon"
+            onclick="location.href='https://github.com/samuel-vongs'"
+          />
+        </div>
+      </div>
+    </section>
+    <section id="about">
+        <p class="section__text__p1">Get To Know More</p>
+        <h1 class="title">About Me</h1>
+        <div class="exp_edu">
+          <div class="section-container">
+              <!-- <div class="section__pic-container">
+                  <img
+                  src="./assets/about-pic.png"
+                  alt="Profile picture"
+                  class="about-pic"
+                  />
+                </div> -->
+                <div class="about-details-container">
+                    <div class="about-containers">
+                        <div class="details-container">
+                            <img
+                            src="./assets/experience.png"
+                            alt="Technologies icon"
+                            class="icon"
+                            />
+                            <h3>Experience</h3>
+                            <p>Two years in, I'm writing my story one project at a time <br/>⦿ Mobile App Developer @<a href="https://www.voiceofonetv.org/" target="_blank">Voice of One TV</a></p>
+                            <p>⦿ Flutter Developer @ Freelance <a href="https://github.com/samuel-vongs" target="_blank">GitHub Link</a></p>
+                        </div>
+                        <div class="details-container">
+                            <img
+                            src="./assets/education.png"
+                            alt="Education icon"
+                            class="icon"
+                            />
+                            <h3>Education</h3>
+                            <p>⦿ B.Tech(Hons) Applied Geology</p>
+                            <br>
+                            <p>⦿ Flutter & Dart - The Complete Guide @<a href="http://udemy.com" target="_blank">Udemy Online Clases</a></p>
+                        </div>
+                    </div>
+                </div>  
+          <div class="text-container">
+            <p>
+              The world of software development is my playground, and VS Code is my digital brush. I use Flutter (Dart) to paint code that brings logic and functionality to life. I'm longing for new challenges and opportunities to create software masterpieces.
+            </p>
+          </div>
+        </div>
+      </div>
+      <img
+        src="./assets/arrow.png"
+        alt="Arrow icon"
+        class="icon arrow"
+        onclick="location.href='./#experience'"
+      />
+    </section>
+    <section id="experience">
+      <p class="section__text__p1">Explore My</p>
+      <h1 class="title">Tech Stack</h1>
+      <!-- <div class="experience-details-container">
+        <div class="about-containers">
+          <div class="details-container">
+            <h2 class="experience-sub-title">Frontend Development</h2>
+            <div class="article-container">
+                <ul>
+                    <li>
+                        <div>
+                            <img
+                              src="./assets/checkmark.png"
+                              alt="Technologies icon"
+                              class="icon"
+                            />
+                            <h3>HTML</h3>
+                        </div>
+                    </li>
+                    <li>
+                        <div>
+                            <img
+                              src="./assets/checkmark.png"
+                              alt="Technologies icon"
+                              class="icon"
+                            />
+                            <h3>CSS</h3>
+                        </div>
+                    </li>
+                    <li>
+                        <div>
+                            <img
+                              src="./assets/checkmark.png"
+                              alt="Technologies icon"
+                              class="icon"
+                            />
+                            <h3>TailwindCSS</h3>
+                        </div>
+                    </li>
+                    <li>
+                        <div>
+                            <img
+                              src="./assets/checkmark.png"
+                              alt="Technologies icon"
+                              class="icon"
+                            />
+                            <h3>JavaScript</h3>
+                        </div>
+                    </li>
+                    <li>
+                        <div>
+                            <img
+                              src="./assets/checkmark.png"
+                              alt="Technologies icon"
+                              class="icon"
+                            />
+                            <h3>React</h3>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div> -->
+        <div class="details-container">
+            <h2 class="experience-sub-title">Flutter Technologies</h2>
+            <div class="article-container">
+                <ul>
+                    <li>
+                        <div>
+                            <img
+                              src="./assets/checkmark.png"
+                              alt="Technologies icon"
+                              class="icon"
+                            />
+                            <h3>Dart</h3>
+                        </div>
+                    </li>
+                    <li>
+                        <div>
+                            <img
+                              src="./assets/checkmark.png"
+                              alt="Technologies icon"
+                              class="icon"
+                            />
+                            <h3>Firebase</h3>
+                        </div>
+                    </li>
+                    <li>
+                        <div>
+                            <img
+                              src="./assets/checkmark.png"
+                              alt="Technologies icon"
+                              class="icon"
+                            />
+                            <h3>Android Development</h3>
+                        </div>
+                    </li>
+                    <li>
+                        <div>
+                            <img
+                              src="./assets/checkmark.png"
+                              alt="Technologies icon"
+                              class="icon"
+                            />
+                            <h3>iOS Development</h3>
+                        </div>
+                    </li>
+                </ul>
+          </div>
+        </div>
+      </div>
+      <img
+        src="./assets/arrow.png"
+        alt="Arrow icon"
+        class="icon arrow"
+        onclick="location.href='./#projects'"
+      />
+    </section>
+    <section id="projects">
+      <p class="section__text__p1">Chekout cool stuff I've built</p>
+      <h1 class="title">VOOTV Mobile</h1>
+      <div class="experience-details-container">
+        <div class="about-containers">
+          <div class="details-container color-container">
+            <div class="article-container">
+              <a>
+                <img
+                src="./assets/vootv.jpg"
+                alt="Project 1"
+                class="project-img"
+                />
+              </a>
+            </div>
+            <h2 class="experience-sub-title project-title">VOOTV Mobile</h2>
+            <div class="btn-container">
+              <button
+              class="btn btn-color-2 project-btn"
+                onclick="location.href='https://github.com/samuel-vongs/VOO-TV-Mobile-App'" target="_blank"
+              >
+                Github
+              </button>
+              <button
+              class="btn btn-color-2 project-btn"
+              onclick="location.href='https://www.linkedin.com/in/timjul-kamven-vongbut/'" target='_blank'
+              >
+              Snapshots
+            </button>
+          </div>
+        </div>
+        
+        <div class="experience-details-container">
+          <h1 class="title">Ruach Connect(Still building 🙃)</h1>
+        <div class="about-containers">
+          <div class="details-container color-container">
+            <div class="article-container">
+                <a>
+                    <img
+                      src="./assets/ruach.jpg"
+                      alt="Project 1"
+                      class="project-img"
+                    />
+                </a>
+            </div>
+            <h2 class="experience-sub-title project-title">Ruach Connect</h2>
+            <div class="btn-container">
+              <button
+                class="btn btn-color-2 project-btn"
+                onclick="location.href='https://github.com/samuel-vongs/Ruach-Connect'" target="_blank"
+              >
+                Github
+              </button>
+              <button
+                class="btn btn-color-2 project-btn"
+                onclick="location.href='https://www.linkedin.com/in/timjul-kamven-vongbut/'" target='_blank'
+              >
+                Snapshots
+              </button>
+            </div>
+          </div>
+          <!-- <div class="details-container color-container">
+            <div class="article-container">
+              <img
+                src="./assets/project-2.png"
+                alt="Project 2"
+                class="project-img"
+              />
+            </div>
+            <h2 class="experience-sub-title project-title">Project Two</h2>
+            <div class="btn-container">
+              <button
+                class="btn btn-color-2 project-btn"
+                onclick="location.href='https://github.com/'"
+              >
+                Github
+              </button>
+              <button
+                class="btn btn-color-2 project-btn"
+                onclick="location.href='https://github.com/'"
+              >
+                Live Demo
+              </button>
+            </div>
+          </div>
+          <div class="details-container color-container">
+            <div class="article-container">
+              <img
+                src="./assets/project-3.png"
+                alt="Project 3"
+                class="project-img"
+              />
+            </div>
+            <h2 class="experience-sub-title project-title">Project Three</h2>
+            <div class="btn-container">
+              <button
+                class="btn btn-color-2 project-btn"
+                onclick="location.href='https://github.com/'"
+              >
+                Github
+              </button>
+              <button
+                class="btn btn-color-2 project-btn"
+                onclick="location.href='https://github.com/'"
+              >
+                Live Demo
+              </button>
+            </div>
+          </div> -->
+        </div>
+      </div>
+      <img
+        src="./assets/arrow.png"
+        alt="Arrow icon"
+        class="icon arrow"
+        onclick="location.href='./#contact'"
+      />
+    </section>
+    <section id="contact">
+      <p class="section__text__p1">Got a project?</p>
+      <h1 class="title">Hit me up</h1>
+      <div class="contact-info-upper-container">
+        <div class="contact-info-container">
+          <img
+            src="./assets/email.png"
+            alt="Email icon"
+            class="icon contact-icon email-icon"
+          />
+          <p><a href="mailto:samuelvongs7123@gmail.com">samuelvongs7123@gmail.com</a></p>
+        </div>
+        <div class="contact-info-container">
+          <img
+            src="./assets/linkedin.png"
+            alt="LinkedIn icon"
+            class="icon contact-icon"
+          />
+          <p><a href="https://www.linkedin.com/in/timjul-kamven-vongbut/" target="_blank">LinkedIn</a></p>
+        </div>
+      </div>
+    </section>
+    <footer>
+      <nav>
+        <div class="nav-links-container">
+          <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#experience">Technologies</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+      </nav>
+      <p>Copyright &#169; 2025 Timjul Kamven Vongbut. All Rights Reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
